@@ -23,6 +23,7 @@ Next >>
 Next >> 
 - [ ] What is a PR comment?
 - [ ] What is the difference between branching vs Tagging ?
+- [ ] How have you resolved merge conflicts?
 - [ ] What you mean by a release?
 - [ ] How releases are managed in Git
 
