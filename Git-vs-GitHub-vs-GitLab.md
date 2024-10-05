@@ -1,0 +1,32 @@
+Git
+------
+- [ ] What is Git and why should you use Git?
+- [ ] What if there was no Git?
+- [ ] Since how long people are using Git?
+- [ ] How people used to manage when there was no Git?
+
+Next >>
+- [ ] What is difference between add, commit and push ?
+- [ ] What is a PR ?
+- [ ] What if there are no PRs?
+- [ ] What is difference between _closing a PR_ vs _declining a PR_ ?
+- [ ] How to merge a change from a branch to main or master?
+- [ ] What is the difference between merge and rebase?
+
+Next >>
+- [ ] What is GitHub ?
+- [ ] What is GitLab?
+- [ ] What is Git plugin in VSCode?
+- [ ] Can you manage code in Git without using Git plugin in VSCode?
+- [ ] Can you manage code using CLI?
+
+Next >> 
+- [ ] What is a PR comment?
+- [ ] What is the difference between branching vs Tagging ?
+- [ ] What you mean by a release?
+- [ ] How releases are managed in Git
+
+Next >>
+- [ ] What is CI status?
+- [ ] What is CD?
+- [ ] What is containerization?
